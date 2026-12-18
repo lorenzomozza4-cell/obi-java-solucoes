@@ -5,15 +5,15 @@ public class Elevador {
     public static void main (String[] args) {
         Scanner entrada = new Scanner(System.in);
 
-        int N = entrada.nextInt(); //N = Número de leituras realizadas pelo sensor
-        int C = entrada.nextInt(); //C = capacidade máxima
+        int N = entrada.nextInt();
+        int C = entrada.nextInt();
 
         int totalPessoas = 0;
         boolean exedeu = false;
 
         for (int i = 0;i < N; i++) {
-            int S = entrada.nextInt(); //S = Quantas pessoas saíram
-            int E = entrada.nextInt(); //E = Quantas pessoas entraram
+            int S = entrada.nextInt();
+            int E = entrada.nextInt(); 
             totalPessoas += E - S;
 
             if (totalPessoas > C) {
