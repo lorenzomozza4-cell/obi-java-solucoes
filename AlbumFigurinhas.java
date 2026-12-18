@@ -4,10 +4,10 @@ public class AlbumFigurinhas {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
 
-        int N = entrada.nextInt(); //Núemro total de figurinhas
+        int N = entrada.nextInt(); 
         boolean[] album = new boolean[N + 1];
 
-        int M = entrada.nextInt(); //Número de figurinhas já compradas
+        int M = entrada.nextInt(); 
 
         for (int i = 0; i < M; i++) {
             int fig = entrada.nextInt();
